@@ -51,3 +51,8 @@ The new “筑梦星球 创耀寰宇” science art exhibition entry is supplied
 CONTACT values come from the supplied CV and the user's GitHub identity. On 2026-10-15 the user requested name-only Xiaohongshu, Douyin and GGAC entries and supplied the Google Scholar URL https://scholar.google.com/citations?user=CAfvYaIAAAAJ&hl=zh-CN. No unrelated namesakes are linked.
 
 On 2026-10-15 the user requested the full public display name 中国科学技术馆“筑梦星球 创耀寰宇”科学艺术展, including the institution in the list title. Its previously supplied 2026 participation year is unchanged.
+
+
+## December additions · 2026-12-08
+
+ADIC artwork is copied unchanged from https://adic.tongji.edu.cn/_upload/tpl/08/54/2132/template2132/images/adic-hero.png to brands/adic-2026.png . ICHEC emblem is copied unchanged from https://www.ichec2026.com/visuals/hero/ichec-emblem-ruins-lotus-v5.png to brands/ichec-2026.png . Rights remain with the respective organizations.

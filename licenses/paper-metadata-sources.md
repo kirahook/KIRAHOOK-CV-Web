@@ -20,3 +20,12 @@ The [official VINCI schedule](https://vinci-symp.org/schedule.html) lists CosmoS
 The session is Monday 2 November 2026, 14:00–15:50, Wen Jin Ballroom A, chaired by Zi-Wei Wu (University of Macau). This is the whole session window, not the exact start/end of the individual presentation. The conference spans 1–4 November; the user's URL fragment points to 1 November registration. No publication date, DOI, full text, presenter identity or award is inferred from a schedule. The [official venue page](https://vinci-symp.org/conference-venue.html) gives the conference venue address; the schedule names Chengbei Wenlan Hotel.
 
 Five photos supplied by Hu Xinyang on 2026-11-03 are copied unchanged into `public/evidence/vinci-2026-*.jpg`, with original filename and SHA-256 recorded in `content/evidence.json`. They show the badge/backdrop, venue display, report-room overview, conference-room exchange, and outdoor flags. People in the scene are not identified. Images use the existing natural-aspect-ratio, zoom and download controls. Research evidence mapping is in `content/vinci-sources.json`.
+
+
+## December additions · 2026-12-08
+
+ADIC 2026 has two separate entries, using the exact titles and byline order supplied in the ConfTool screenshots. Xinyang Hu is first of four authors. The screenshots and user identify these as accepted conference records. DOI, publication date and paper PDF remain null. The official Tongji site announces conference dates of 10–11 December 2026, peer review and planned Design Society / ISBN proceedings publication.
+
+SIGGRAPH DAC: user-supplied 00_006_CosmicSonic.pdf is preserved byte-for-byte, with a rendered JPEG preview. It names Xinyang Hu, Qianxi Tan and Tianyang Ji, dates the exhibition 24 September–8 October 2026, and leaves the issue date as a template placeholder. Official listing https://dac.siggraph.org/exhibition/2026-urban-digital-canvas-shanghai/artworks/ and work page https://dac.siggraph.org/artwork/cosmic-sonic/ confirm the work and byline. The work page explicitly says Online only. The supplied banner PNG is unchanged.
+
+ICHEC 2026: user-confirmed POWER · ENTROPY · TOWER is independently matched to the Art Gallery entry 3-204, physical PDF page 25, in https://www.ichec2026.com/downloads/program/ICHEC%202026%20Program%20Book.pdf . It lists Xiaqiu Lin, Xinyang Hu and Jennifer McHugh, Day 1 November 23 at the Meeting Foyer Art Gallery Area. No personal award is assigned. The original program book and a full-page preview are retained.

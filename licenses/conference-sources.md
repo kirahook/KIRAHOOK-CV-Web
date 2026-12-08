@@ -43,3 +43,8 @@ The user requested a reserved academic entry for the seventh Art and Science Int
 - [Official registration page](http://iukm.zju.edu.cn/iscid/Registration.html) and [conference homepage](http://iukm.zju.edu.cn/iscid/index.html) currently describe the **2026 19th edition**. They identify Zhejiang University as financial sponsor; IEEE CIS Nanjing Chapter and the Professional Committee of CAAI AI Creativity and Digital Art as technical sponsors; University of Bristol and Zhejiang Sci-Tech University as patrons. These roles are scoped to the current official page; the personal ISCID 2025 paper and DOI remain unchanged.
 - Five original footer images were saved byte for byte from the official site: `images/index_09.jpg` (ZJU), `images/CAAI.jpg` (CAAI), `images/ieee_logo_mb_tagline.gif` (IEEE), `images/index_12.png` (Bristol), `images/ligong.jpg` (ZSTU). These identify the organizations shown by the website; generic CAAI/IEEE marks are not represented as specialized committee logos. SHA-256 provenance is in `content/iscid-sources.json`.
 - [Official programme page](http://iukm.zju.edu.cn/iscid/Programme.html) links `ProgrammeISCID2025.pdf`, which returned HTTP 404 when checked. Exact-filename, conference-title and official-domain searches found no usable official PDF. Wayback availability and CDX queries found no snapshot of the linked PDF. No PDF, timetable or 2025 committee names are fabricated or replaced with an unrelated event.
+
+
+## December additions · 2026-12-08
+
+ADIC 2026 sources: https://adic.tongji.edu.cn/ and https://www.designsociety.org/2105/adic_2026 . Hosted by Tongji University College of Design and Innovation, endorsed by The Design Society. No university or CCF / ICORE rank has been inferred.

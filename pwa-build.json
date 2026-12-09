@@ -1,9 +1,9 @@
 {
-  "version": "1ed006e4247001e9",
-  "bytes": 188567456,
+  "version": "2cff57503063b9b8",
+  "bytes": 188569166,
   "coreFiles": [
     "assets/archive-cassette.dda42b9b3b471d11.glb",
-    "assets/index-BA64ab5z.js",
+    "assets/index-B5nOXwES.js",
     "assets/index-CdgPFgyM.css",
     "assets/portfolio-atlas.f52bd8ef8508a6be.png",
     "favicon.svg",
@@ -53,7 +53,7 @@
     "manifest.webmanifest",
     "portfolio/page-03.jpg"
   ],
-  "coreBytes": 9796206,
+  "coreBytes": 9797916,
   "files": [
     "archives/RHINE-LAB-X-001.txt",
     "archives/RHINE-LAB-X-002.txt",
@@ -80,7 +80,7 @@
     "assets/archive-assembly.d411170676f55a32.glb",
     "assets/archive-cassette.dda42b9b3b471d11.glb",
     "assets/boot-lettering-notice.txt",
-    "assets/index-BA64ab5z.js",
+    "assets/index-B5nOXwES.js",
     "assets/index-CdgPFgyM.css",
     "assets/pdf-CfhDiWmk.js",
     "assets/pdf.worker-sdBKBKVr.js",

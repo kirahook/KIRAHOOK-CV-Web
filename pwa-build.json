@@ -1,10 +1,10 @@
 {
-  "version": "6fa31da1949db074",
-  "bytes": 188571120,
+  "version": "11b320bca77e7c70",
+  "bytes": 189082640,
   "coreFiles": [
     "assets/archive-cassette.dda42b9b3b471d11.glb",
     "assets/index-B6jL0Mme.css",
-    "assets/index-DbogLYRV.js",
+    "assets/index-C4H6gunt.js",
     "assets/portfolio-atlas.f52bd8ef8508a6be.png",
     "favicon.svg",
     "fonts/misans-webfont-4.3.1/bold/0.woff2",
@@ -53,7 +53,7 @@
     "manifest.webmanifest",
     "portfolio/page-03.jpg"
   ],
-  "coreBytes": 9799870,
+  "coreBytes": 9800981,
   "files": [
     "archives/RHINE-LAB-X-001.txt",
     "archives/RHINE-LAB-X-002.txt",
@@ -81,7 +81,7 @@
     "assets/archive-cassette.dda42b9b3b471d11.glb",
     "assets/boot-lettering-notice.txt",
     "assets/index-B6jL0Mme.css",
-    "assets/index-DbogLYRV.js",
+    "assets/index-C4H6gunt.js",
     "assets/pdf-CfhDiWmk.js",
     "assets/pdf.worker-sdBKBKVr.js",
     "assets/portfolio-atlas.f52bd8ef8508a6be.png",
@@ -193,6 +193,8 @@
     "evidence/siggraph-dac-2026-cosmic-sonic-certificate.jpg",
     "evidence/siggraph-dac-2026-shanghai-banner.png",
     "evidence/tasie-2026-poster.jpg",
+    "evidence/tsinghua-doctoral-forum-854-acceptance.jpg",
+    "evidence/tsinghua-doctoral-forum-854-venue.jpg",
     "evidence/vinci-2026-badge.jpg",
     "evidence/vinci-2026-session-front.jpg",
     "evidence/vinci-2026-session-wide.jpg",

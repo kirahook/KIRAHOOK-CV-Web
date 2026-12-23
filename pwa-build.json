@@ -1,10 +1,10 @@
 {
-  "version": "fadb479dcffd6a02",
-  "bytes": 192018538,
+  "version": "cd437e0afa0a6650",
+  "bytes": 192405508,
   "coreFiles": [
     "assets/archive-cassette.dda42b9b3b471d11.glb",
     "assets/index-B6jL0Mme.css",
-    "assets/index-KCz0g7BN.js",
+    "assets/index-Ze6bQRl1.js",
     "assets/portfolio-atlas.f52bd8ef8508a6be.png",
     "favicon.svg",
     "fonts/misans-webfont-4.3.1/bold/0.woff2",
@@ -53,7 +53,7 @@
     "manifest.webmanifest",
     "portfolio/page-03.jpg"
   ],
-  "coreBytes": 9803466,
+  "coreBytes": 9805696,
   "files": [
     "archives/RHINE-LAB-X-001.txt",
     "archives/RHINE-LAB-X-002.txt",
@@ -81,7 +81,7 @@
     "assets/archive-cassette.dda42b9b3b471d11.glb",
     "assets/boot-lettering-notice.txt",
     "assets/index-B6jL0Mme.css",
-    "assets/index-KCz0g7BN.js",
+    "assets/index-Ze6bQRl1.js",
     "assets/pdf-CfhDiWmk.js",
     "assets/pdf.worker-sdBKBKVr.js",
     "assets/portfolio-atlas.f52bd8ef8508a6be.png",
@@ -144,6 +144,7 @@
     "brands/x-lab.svg",
     "brands/xishanju.png",
     "brands/yd-design-2023.jpg",
+    "brands/zhihu-hackathon-logo-dark.svg",
     "conferences/cdigra-2026-program.pdf",
     "conferences/ichec-2026-program.pdf",
     "documents/hu-xinyang-cv-supplement-2026-10.pdf",
@@ -211,6 +212,7 @@
     "evidence/visap-2026-ice-archives.jpg",
     "evidence/visap-2026-met-warehouse-exterior.jpg",
     "evidence/visap-2026-vis-session.jpg",
+    "evidence/zhihu-hackathon-s3-2026-certificate.png",
     "exhibitions/art-science-2024-reference.jpg",
     "favicon.svg",
     "fonts/MiSans-license.pdf",

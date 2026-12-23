@@ -2,14 +2,14 @@
 
 胡鑫洋 · KIRAHOOK 个人简历与作品集。
 
-同步日期 2026-12-22
+同步日期 2026-12-23
 
-本次更新调整国际赛事排序，RED DOT 第一位，IDA 第二位。
+本次更新在 AI HACKATHON 栏目加入知乎黑客松 S3 湾区共创季入围奖及参赛凭证。
 
-[打开当前网站](https://kirahook.github.io/KIRAHOOK-CV-Web/latest.html?scene=archive&v=fadb479dcffd6a02)
+[打开当前网站](https://kirahook.github.io/KIRAHOOK-CV-Web/latest.html?scene=archive&v=cd437e0afa0a6650)
 
-网页版本 fadb479dcffd6a02
+网页版本 cd437e0afa0a6650
 
-对应源码提交 bfc904e0f273b1f339eb12da69fd5967046697ce
+对应源码提交 8d9c07f48755dc9e088a2e17a13a60088278e93a
 
 Compiled website and user-authorized portfolio assets. Source is maintained in the private KIRAHOOK-CV repository.
